@@ -1,6 +1,6 @@
 ### Hi there, I'm JP - aka [JP Voogt][website] 👋 
 
-[![Website](https://img.shields.io/website?label=blog.voogie.online&style=for-the-badge&url=https%3A%2F%2Fblog.voogie.online)](https://blog.voogie.online)
+[![Website](https://img.shields.io/website?label=blog.voogt.co.za&style=for-the-badge&url=https%3A%2F%2Fblog.voogt.co.za)](https://blog.voogt.co.za)
 [![Twitter Follow](https://img.shields.io/twitter/follow/jpvoogt?color=1DA1F2&logo=twitter&style=for-the-badge)](https://twitter.com/intent/follow?original_referer=https%3A%2F%2Fgithub.com%2Fjpvoogt&screen_name=JPVoogt)
 
 ## South African Data Tinkerer, [Microsoft][microsoft] Fanboy,  Formula 1 enthusiasts, Father and Co-Founder of [Kampi.co.za][Kampi.co.za]
@@ -13,7 +13,7 @@
 
 ### Connect with me:
 
-[<img align="left" alt="blog.voogie.online" width="22px" src="https://raw.githubusercontent.com/iconic/open-iconic/master/svg/globe.svg" />][website]
+[<img align="left" alt="blog.voogt.co.za" width="22px" src="https://raw.githubusercontent.com/iconic/open-iconic/master/svg/globe.svg" />][website]
 [<img align="left" alt="jvoogt | YouTube" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/youtube.svg" />][youtube]
 [<img align="left" alt="jvoogt | Twitter" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/twitter.svg" />][twitter]
 [<img align="left" alt="jvoogt | LinkedIn" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" />][linkedin]
@@ -54,14 +54,14 @@
 ### 📕 Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
-- [Learning TSQL for Analytics](https://blog.voogie.online/how2/2020/12/02/Learning-TSQL-for-Analytics/)
-- [Create SQL Code Snippets in Azure Data Studio](https://blog.voogie.online/how2/2020/11/27/Create-SQL-Code-Snippets-in-Azure-Data-Studio/)
-- [Reading SAS files into Azure Databricks](https://blog.voogie.online/how2/2020/11/24/Read-SAS-files-into-a-Dataframe-in-Azure-Databricks/)
-- [How to Mount Azure Storage to Azure Databricks](https://blog.voogie.online/how2/2020/11/23/Mounting-Azure-Storage-in-Azure_Databricks-Using-SAS/)
-- [Azure Synapse Query Monitoring](https://blog.voogie.online/how2/2020/11/05/Azure-Synapse_Query-Monitoring/)
+- [Learning TSQL for Analytics](https://blog.voogt.co.za/how2/2020/12/02/Learning-TSQL-for-Analytics/)
+- [Create SQL Code Snippets in Azure Data Studio](https://blog.voogt.co.za/how2/2020/11/27/Create-SQL-Code-Snippets-in-Azure-Data-Studio/)
+- [Reading SAS files into Azure Databricks](https://blog.voogt.co.za/how2/2020/11/24/Read-SAS-files-into-a-Dataframe-in-Azure-Databricks/)
+- [How to Mount Azure Storage to Azure Databricks](https://blog.voogt.co.za/how2/2020/11/23/Mounting-Azure-Storage-in-Azure_Databricks-Using-SAS/)
+- [Azure Synapse Query Monitoring](https://blog.voogt.co.za/how2/2020/11/05/Azure-Synapse_Query-Monitoring/)
 <!-- BLOG-POST-LIST:END -->
 
-➡️ [more blog posts...](https://blog.voogie.online)
+➡️ [more blog posts...](https://blog.voogt.co.za)
 
 ---
 
@@ -69,7 +69,7 @@
 
 
 
-[website]: https://blog.voogie.online
+[website]: https://blog.voogt.co.za
 [twitter]: https://twitter.com/jpvoogt
 [youtube]: https://www.youtube.com/channel/UCaunJ16mYqMye0JEP2tFyqw
 [instagram]: https://instagram.com/jpvoogt
