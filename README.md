@@ -54,11 +54,11 @@
 ### 📕 Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [The Conversation Framework - A Leader&#39;s Guide to the Talks Nobody Wants to Have](https://blog.voogt.co.za/leadership/2025/12/20/The-Conversation-Framework/)
+- [Building Complex Web Apps with Claude Code, React, and FastAPI](https://blog.voogt.co.za/code/2025/12/20/Claude-Code-Guide/)
 - [Learning TSQL for Analytics](https://blog.voogt.co.za/how2/2020/12/02/Learning-TSQL-for-Analytics/)
 - [Create SQL Code Snippets in Azure Data Studio](https://blog.voogt.co.za/how2/2020/11/27/Create-SQL-Code-Snippets-in-Azure-Data-Studio/)
 - [Reading SAS files into Azure Databricks](https://blog.voogt.co.za/how2/2020/11/24/Read-SAS-files-into-a-Dataframe-in-Azure-Databricks/)
-- [How to Mount Azure Storage to Azure Databricks](https://blog.voogt.co.za/how2/2020/11/23/Mounting-Azure-Storage-in-Azure_Databricks-Using-SAS/)
-- [Azure Synapse Query Monitoring](https://blog.voogt.co.za/how2/2020/11/05/Azure-Synapse_Query-Monitoring/)
 <!-- BLOG-POST-LIST:END -->
 
 ➡️ [more blog posts...](https://blog.voogt.co.za)
